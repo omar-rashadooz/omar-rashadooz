@@ -44,11 +44,12 @@
 ## 🎯 What I'm Working Towards
 
 - [x] Master HTML, CSS & JavaScript
+- [ ] Master C++ and Firmwares 
 - [x] Learn low-level programming with C & C++
 - [ ] Learn a frontend framework (React)
 - [ ] Learn backend development (Node.js / Python)
 - [ ] Build and deploy full-stack projects
-- [ ] Build my own mini game
+- [x] Build my own mini game
 - [x] Build a tiny operating system kernel 🤓
 
 ---
